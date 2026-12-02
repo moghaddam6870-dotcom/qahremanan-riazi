@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ir.mersad.qahremanan'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'ir.mersad.qahremanan'
+        minSdk 23
+        targetSdk 35
+        versionCode 3
+        versionName '3.0'
+    }
+}
